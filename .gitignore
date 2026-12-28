@@ -1,0 +1,7 @@
+DerivedData/
+dist/
+*.ipa
+xcuserdata/
+*.xcuserstate
+*.bak*
+.DS_Store
