@@ -1,0 +1,208 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+        020000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ShizhangUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+        020000000000000000000002 = {isa = PBXFileSystemSynchronizedRootGroup; path = UITests; sourceTree = "<group>"; };
+        020000000000000000000003 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        020000000000000000000004 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        020000000000000000000005 = {isa = PBXNativeTarget; buildConfigurationList = 020000000000000000000006; buildPhases = (020000000000000000000003, 020000000000000000000004); buildRules = (); dependencies = (02000000000000000000000A); fileSystemSynchronizedGroups = (020000000000000000000002); name = ShizhangUITests; productName = ShizhangUITests; productReference = 020000000000000000000001; productType = "com.apple.product-type.bundle.ui-testing"; };
+        020000000000000000000006 = {isa = XCConfigurationList; buildConfigurations = (020000000000000000000007, 020000000000000000000008); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        020000000000000000000007 = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = "com.example.shizhang.uitests"; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = Shizhang; }; name = Debug; };
+        020000000000000000000008 = {isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; PRODUCT_BUNDLE_IDENTIFIER = "com.example.shizhang.uitests"; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_TARGET_NAME = Shizhang; }; name = Release; };
+        020000000000000000000009 = {isa = PBXContainerItemProxy; containerPortal = 010000000000000000000001; proxyType = 1; remoteGlobalIDString = 010000000000000000000002; remoteInfo = Shizhang; };
+        02000000000000000000000A = {isa = PBXTargetDependency; target = 010000000000000000000002; targetProxy = 020000000000000000000009; };
+
+
+/* Begin PBXFileReference section */
+		010000000000000000000006 /* Shizhang.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Shizhang.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		010000000000000000000010 /* Shizhang.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shizhang.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		010000000000000000000005 /* Shizhang */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shizhang;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		010000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		010000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000005 /* Shizhang */,
+                020000000000000000000002 /* UITests */,
+				010000000000000000000004 /* Products */,
+				010000000000000000000010 /* Shizhang.xcconfig */,
+			);
+			sourceTree = "<group>";
+		};
+		010000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				010000000000000000000006 /* Shizhang.app */,
+                020000000000000000000001 /* ShizhangUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		010000000000000000000002 /* Shizhang */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01000000000000000000000B /* Build configuration list for PBXNativeTarget "Shizhang" */;
+			buildPhases = (
+				010000000000000000000007 /* Sources */,
+				010000000000000000000008 /* Frameworks */,
+				010000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				010000000000000000000005 /* Shizhang */,
+			);
+			name = Shizhang;
+			packageProductDependencies = (
+			);
+			productName = Shizhang;
+			productReference = 010000000000000000000006 /* Shizhang.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		010000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					010000000000000000000002 = {
+						CreatedOnToolsVersion = 26.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 01000000000000000000000A /* Build configuration list for PBXProject "Shizhang" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 010000000000000000000003;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 010000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				010000000000000000000002 /* Shizhang */,
+                020000000000000000000005 /* ShizhangUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		010000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		010000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		01000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		01000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		01000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 010000000000000000000010 /* Shizhang.xcconfig */;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		01000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 010000000000000000000010 /* Shizhang.xcconfig */;
+			buildSettings = {
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01000000000000000000000A /* Build configuration list for PBXProject "Shizhang" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01000000000000000000000C /* Debug */,
+				01000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		01000000000000000000000B /* Build configuration list for PBXNativeTarget "Shizhang" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01000000000000000000000E /* Debug */,
+				01000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 010000000000000000000001 /* Project object */;
+}
