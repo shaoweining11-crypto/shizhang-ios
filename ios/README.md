@@ -1,6 +1,6 @@
-# 🐭粮日记 (Shizhang) · iOS Client
+# Shizhang · iOS Client
 
-Source code of the iOS client for **🐭粮日记 (Shizhang)**, a self-hosted bookkeeping app. Built with SwiftUI; requires iOS 17 or later.
+Source code of the iOS client for **Shizhang**, a self-hosted bookkeeping app. Built with SwiftUI; requires iOS 17 or later.
 
 ## About
 
